@@ -1,0 +1,2 @@
+winfspy==0.8.4
+pymobiledevice3==4.20.17
